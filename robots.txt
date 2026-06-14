@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prelodiv.github.io/cafe-colombia/sitemap.xml
