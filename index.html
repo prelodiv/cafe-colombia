@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafe Colombia | Restaurante Colombiano en Lynn, MA</title>
+<meta name="description" content="Cafe Colombia: comida colombiana auténtica en Lynn, MA. Desayunos, bandeja paisa, mariscos y más. Abierto todos los días de 6 AM a 9 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cafe:#3B2417; --cafe-claro:#5A3A26; --crema:#FBF5EB;
+  --maiz:#F2B705; --achiote:#C8401A; --hoja:#3E5C3A; --tinta:#2A1D14;
+  font-size:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',sans-serif;color:var(--tinta);background:var(--crema);line-height:1.6}
+h1,h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.15}
+img{max-width:100%;display:block}
+a{color:inherit}
+.contenedor{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+.eyebrow{display:inline-block;background:var(--maiz);color:var(--tinta);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+.btn{display:inline-block;background:var(--achiote);color:#fff;font-weight:700;padding:.8rem 1.8rem;border-radius:999px;text-decoration:none;border:none;cursor:pointer;transition:transform .15s ease, background .15s ease;font-size:1rem}
+.btn:hover{background:#A93312;transform:translateY(-2px)}
+.btn--claro{background:var(--maiz);color:var(--tinta)}
+.btn--claro:hover{background:#D9A300}
+header{position:sticky;top:0;z-index:50;background:var(--cafe);color:var(--crema);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Alfa Slab One',serif;font-size:1.25rem;color:var(--maiz);text-decoration:none}
+nav ul{display:flex;gap:1.4rem;list-style:none}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;opacity:.9}
+nav a:hover{color:var(--maiz);opacity:1}
+.menu-btn{display:none;background:none;border:none;color:var(--crema);font-size:1.6rem;cursor:pointer}
+.hero{background:var(--cafe);color:var(--crema);padding:5rem 0;overflow:hidden}
+.hero .contenedor{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);color:var(--maiz)}
+.hero p{font-size:1.2rem;margin:1rem 0 1.8rem;opacity:.92}
+.hero img{border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.4);width:100%;height:360px;object-fit:cover}
+.nosotros .contenedor{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.nosotros img{border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.18);width:100%;height:380px;object-fit:cover}
+.menu-sec{background:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 2rem}
+.tab{background:var(--crema);border:2px solid var(--cafe);border-radius:999px;padding:.55rem 1.2rem;font-weight:700;cursor:pointer;font-size:.95rem;font-family:inherit}
+.tab.activa{background:var(--cafe);color:var(--maiz)}
+.panel{display:none;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:start}
+.panel.activa{display:grid}
+.panel img{border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.15);width:100%;height:340px;object-fit:cover}
+.plato{padding:1rem 0;border-bottom:1px dashed #D8C9B0}
+.plato h3{font-size:1.05rem;font-family:'Source Sans 3',sans-serif;font-weight:700;display:flex;justify-content:space-between;gap:1rem}
+.plato .precio{color:var(--achiote);white-space:nowrap}
+.plato p{font-size:.95rem;color:#5d4a38}
+.razones{background:var(--hoja);color:var(--crema);text-align:center}
+.razones h2{color:#fff}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2.5rem}
+.razon{background:rgba(255,255,255,.08);border-radius:14px;padding:1.6rem 1.2rem}
+.razon .icono{font-size:2.2rem;margin-bottom:.6rem}
+.razon h3{font-size:1.05rem;font-family:'Source Sans 3',sans-serif;font-weight:700;margin-bottom:.4rem}
+.razon p{font-size:.9rem;opacity:.9}
+.grid-tarjetas{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2rem}
+.tarjeta img{border-radius:12px;width:100%;height:170px;object-fit:cover;margin-bottom:.6rem;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.tarjeta h3{font-size:1rem;font-family:'Source Sans 3',sans-serif;font-weight:700;text-align:center}
+.galeria{background:#fff}
+.grid-galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.grid-galeria img{border-radius:12px;width:100%;height:220px;object-fit:cover;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.testimonios{background:var(--cafe);color:var(--crema);text-align:center}
+.testimonios h2{color:var(--maiz)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem}
+.testimonio{background:rgba(255,255,255,.06);border-radius:14px;padding:1.8rem;font-style:italic}
+.testimonio strong{display:block;margin-top:1rem;font-style:normal;color:var(--maiz)}
+.info .contenedor{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.horarios li{list-style:none;display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px dashed #D8C9B0;font-weight:600}
+.contacto p{margin:.6rem 0;font-size:1.05rem}
+.pills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.pill{background:#EFE5D4;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:600}
+footer{background:var(--tinta);color:#CBBBA6;text-align:center;padding:2rem 1rem;font-size:.9rem}
+footer a{color:var(--maiz);text-decoration:none;margin:0 .5rem}
+@media (max-width:820px){
+  .hero .contenedor,.nosotros .contenedor,.panel,.info .contenedor{grid-template-columns:1fr}
+  .grid-4,.grid-tarjetas{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:1fr}
+  .grid-galeria{grid-template-columns:repeat(2,1fr)}
+  nav ul{position:absolute;top:64px;right:0;left:0;background:var(--cafe);flex-direction:column;padding:1rem 1.5rem;display:none}
+  nav ul.abierto{display:flex}
+  .menu-btn{display:block}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor nav">
+    <a class="logo" href="#inicio">Cafe Colombia</a>
+    <button class="menu-btn" aria-label="Abrir menú" onclick="document.getElementById('navlinks').classList.toggle('abierto')">☰</button>
+    <nav>
+      <ul id="navlinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="contenedor">
+    <div>
+      <span class="eyebrow">Sabor colombiano en Lynn, MA</span>
+      <h1>Cafe Colombia</h1>
+      <p>¡Ven y come con nosotros! Cocina colombiana tradicional, hecha con cariño y los ingredientes más frescos. Desayunos, almuerzos y mariscos todos los días.</p>
+      <a class="btn" href="#menu">Ver el menú</a>
+      <a class="btn btn--claro" href="#contacto" style="margin-left:.6rem">Cómo llegar</a>
+    </div>
+    <img src="imagenes/bandeja-paisa.jpg" alt="Bandeja paisa con carne, chicharrón, chorizo, huevo, plátano, arepa y aguacate">
+  </div>
+</section>
+
+<section class="nosotros" id="nosotros">
+  <div class="contenedor">
+    <img src="imagenes/desayuno-montanero.jpg" alt="Desayuno montañero con carne, calentado, huevos pericos, arepa y café">
+    <div>
+      <span class="eyebrow">Nuestra historia</span>
+      <h2>Sobre nosotros</h2>
+      <p><strong>Cafe Colombia</strong> es un restaurante colombiano auténtico en Lynn, MA. Ofrecemos un menú tradicional con sazón colombiana, porciones generosas y precios justos, ideal para comer aquí o llevar.</p>
+      <p style="margin-top:.8rem">Servimos cocina colombiana tradicional e innovadora en un ambiente amable y con excelente servicio. Te invitamos a probar nuestros platos y vivir una experiencia memorable.</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu-sec" id="menu">
+  <div class="contenedor">
+    <span class="eyebrow">Para todos los gustos</span>
+    <h2>Nuestro delicioso menú</h2>
+
+    <div class="tabs" role="tablist">
+      <button class="tab activa" onclick="mostrar('desayunos',this)">Desayunos</button>
+      <button class="tab" onclick="mostrar('tipicos',this)">Platos típicos</button>
+      <button class="tab" onclick="mostrar('mar',this)">Comida de mar</button>
+      <button class="tab" onclick="mostrar('aperitivos',this)">Aperitivos</button>
+    </div>
+
+    <div class="panel activa" id="desayunos">
+      <div>
+        <div class="plato"><h3>Calentado con Huevos <span class="precio">$10.50</span></h3><p>Arroz y frijoles del día con huevos al gusto.</p></div>
+        <div class="plato"><h3>Calentado Paisa <span class="precio">$12.50</span></h3><p>Calentado tradicional con carne, huevos pericos, arepa y café.</p></div>
+        <div class="plato"><h3>Desayuno Montañero <span class="precio">$10.90</span></h3><p>Carne, calentado, huevo, chorizo, arepa y café.</p></div>
+        <div class="plato"><h3>Desayuno de la Casa <span class="precio">$9.95</span></h3><p>El desayuno especial de Cafe Colombia.</p></div>
+        <div class="plato"><h3>Desayuno Americano <span class="precio">$8.00</span></h3><p>Huevos, tocineta, papas y tostadas.</p></div>
+        <div class="plato"><h3>Huevo con Chorizo <span class="precio">$8.00</span></h3><p>Huevos acompañados de chorizo.</p></div>
+        <div class="plato"><h3>Omelette <span class="precio">$7.85</span></h3><p>Omelette al gusto.</p></div>
+        <div class="plato"><h3>Carne Asada con Arepa y Quesito <span class="precio">$11.85</span></h3><p>Carne asada con arepa y quesito fresco.</p></div>
+        <div class="plato"><h3>Arepa con Quesito <span class="precio">$3.75</span></h3><p>Arepa de maíz con quesito.</p></div>
+        <div class="plato"><h3>Arepa de Choclo con Quesito <span class="precio">$4.00</span></h3><p>Arepa dulce de maíz con quesito.</p></div>
+        <div class="plato"><h3>Bacon, Egg &amp; Cheese Croissant <span class="precio">$4.00</span></h3><p>Croissant con tocineta, huevo y queso.</p></div>
+        <div class="plato"><h3>Blueberry Pancakes <span class="precio">$4.00</span></h3><p>Panqueques con arándanos.</p></div>
+      </div>
+      <img src="imagenes/calentado-paisa.jpg" alt="Calentado paisa con carne, arroz con frijoles, huevos pericos, arepa con queso y café">
+    </div>
+
+    <div class="panel" id="tipicos">
+      <div>
+        <div class="plato"><h3>Bandeja Paisa <span class="precio">Precio según carta</span></h3><p>Frijoles, arroz, carne, chicharrón, chorizo, huevo, plátano maduro, arepa y aguacate.</p></div>
+        <div class="plato"><h3>Desayuno Montañero <span class="precio">$10.90</span></h3><p>Carne, calentado, huevo, chorizo, arepa y café.</p></div>
+        <div class="plato"><h3>Carne Asada con Arepa y Quesito <span class="precio">$11.85</span></h3><p>Carne a la plancha con arepa y quesito.</p></div>
+      </div>
+      <img src="imagenes/bandeja-paisa.jpg" alt="Bandeja paisa completa">
+    </div>
+
+    <div class="panel" id="mar">
+      <div>
+        <div class="plato"><h3>Trucha con Patacón <span class="precio">Precio según carta</span></h3><p>Filete de trucha a la plancha con plátano y ensalada.</p></div>
+        <div class="plato"><h3>Pescado en Salsa <span class="precio">Precio según carta</span></h3><p>Pescado apanado bañado en salsa de mariscos, con yuca frita y arroz.</p></div>
+        <div class="plato"><h3>Mar y Tierra <span class="precio">Precio según carta</span></h3><p>Camarones y pollo en salsa cremosa con arroz y yuca frita.</p></div>
+      </div>
+      <img src="imagenes/pescado-salsa.jpg" alt="Pescado en salsa de mariscos con yuca frita y arroz">
+    </div>
+
+    <div class="panel" id="aperitivos">
+      <div>
+        <div class="plato"><h3>Empanadas <span class="precio">Precio según carta</span></h3><p>Empanadas colombianas crocantes con ají de la casa.</p></div>
+        <div class="plato"><h3>Arepa con Quesito <span class="precio">$3.75</span></h3><p>Arepa de maíz con quesito fresco.</p></div>
+        <div class="plato"><h3>Arepa de Choclo con Quesito <span class="precio">$4.00</span></h3><p>Arepa dulce de maíz con quesito.</p></div>
+      </div>
+      <img src="imagenes/empanadas.jpg" alt="Tres empanadas colombianas con salsa">
+    </div>
+  </div>
+</section>
+
+<section class="razones">
+  <div class="contenedor">
+    <h2>¿Por qué elegirnos?</h2>
+    <p>"La comida no es solo energía: es una experiencia."</p>
+    <div class="grid-4">
+      <div class="razon"><div class="icono">🛵</div><h3>Domicilios rápidos</h3><p>Pide por Uber Eats o DoorDash y recibe tu comida caliente.</p></div>
+      <div class="razon"><div class="icono">🤝</div><h3>Buen servicio</h3><p>Te atendemos con amabilidad, como en familia.</p></div>
+      <div class="razon"><div class="icono">🍲</div><h3>Recetas de verdad</h3><p>Sazón colombiana tradicional que sabe a casa.</p></div>
+      <div class="razon"><div class="icono">🌽</div><h3>Siempre fresco</h3><p>Cocinamos todos los días con ingredientes frescos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor">
+    <span class="eyebrow">Los favoritos</span>
+    <h2>Lo más pedido</h2>
+    <div class="grid-tarjetas">
+      <div class="tarjeta"><img src="imagenes/bandeja-paisa.jpg" alt="Bandeja paisa"><h3>Bandeja Paisa</h3></div>
+      <div class="tarjeta"><img src="imagenes/empanadas.jpg" alt="Empanadas"><h3>Empanadas</h3></div>
+      <div class="tarjeta"><img src="imagenes/mar-y-tierra.jpg" alt="Mar y tierra"><h3>Mar y Tierra</h3></div>
+      <div class="tarjeta"><img src="imagenes/trucha-patacon.jpg" alt="Trucha con patacón"><h3>Trucha con Patacón</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonios">
+  <div class="contenedor">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <div class="grid-3">
+      <div class="testimonio">"Si quieres sentir que estás en Colombia, ven a Cafe Colombia. ¡Nunca te van a decepcionar! La comida es deliciosa."<strong>Katrina Quiñónez</strong></div>
+      <div class="testimonio">"Siempre me ha encantado Cafe Colombia. El café y los buñuelos son espectaculares, y las porciones son enormes."<strong>Fariha Ashraf</strong></div>
+      <div class="testimonio">"Vine a desayunar por primera vez y pedí el Calentado Paisa. ¡Las porciones son gigantes!"<strong>Andrés Niño</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" id="galeria">
+  <div class="contenedor">
+    <span class="eyebrow">Para abrir el apetito</span>
+    <h2>Nuestra galería</h2>
+    <div class="grid-galeria">
+      <img src="imagenes/desayuno-americano.jpg" alt="Desayuno americano con huevos, tocineta, papas y tostadas">
+      <img src="imagenes/calentado-paisa.jpg" alt="Calentado paisa">
+      <img src="imagenes/desayuno-montanero.jpg" alt="Desayuno montañero">
+      <img src="imagenes/trucha-patacon.jpg" alt="Trucha con patacón y ensalada">
+      <img src="imagenes/mar-y-tierra.jpg" alt="Mar y tierra con camarones y pollo">
+      <img src="imagenes/croissant.jpg" alt="Croissant de tocineta, huevo y queso">
+    </div>
+  </div>
+</section>
+
+<section class="info" id="contacto">
+  <div class="contenedor">
+    <div>
+      <span class="eyebrow">Te esperamos</span>
+      <h2>Horarios</h2>
+      <ul class="horarios">
+        <li><span>Lunes</span><span>6:00 AM – 9:00 PM</span></li>
+        <li><span>Martes</span><span>6:00 AM – 9:00 PM</span></li>
+        <li><span>Miércoles</span><span>6:00 AM – 9:00 PM</span></li>
+        <li><span>Jueves</span><span>6:00 AM – 9:00 PM</span></li>
+        <li><span>Viernes</span><span>6:00 AM – 9:00 PM</span></li>
+        <li><span>Sábado</span><span>6:00 AM – 9:00 PM</span></li>
+        <li><span>Domingo</span><span>6:00 AM – 9:00 PM</span></li>
+      </ul>
+      <p style="margin-top:1rem"><strong>Servicios:</strong></p>
+      <div class="pills"><span class="pill">Comer aquí</span><span class="pill">Para llevar</span><span class="pill">Domicilio</span></div>
+    </div>
+    <div class="contacto">
+      <h2>Contacto</h2>
+      <p>📍 <strong>Dirección:</strong> 34 Acorn St, Lynn, MA 01902</p>
+      <p>📞 <strong>Teléfono:</strong> <a href="tel:+17815932444">(781) 593-2444</a></p>
+      <p><strong>Métodos de pago:</strong></p>
+      <div class="pills"><span class="pill">Visa</span><span class="pill">Mastercard</span><span class="pill">American Express</span></div>
+      <p style="margin-top:.8rem"><strong>Pide a domicilio:</strong></p>
+      <div class="pills"><span class="pill">Uber Eats</span><span class="pill">DoorDash</span></div>
+      <p style="margin-top:.8rem"><strong>Síguenos:</strong>
+        <a href="https://www.facebook.com/p/Cafe-colombia-100059899875421/" target="_blank" rel="noopener" style="color:var(--achiote);font-weight:700">Facebook</a> ·
+        <a href="https://www.instagram.com/cafecolombialynn/" target="_blank" rel="noopener" style="color:var(--achiote);font-weight:700">Instagram</a>
+      </p>
+      <iframe title="Mapa Cafe Colombia" width="100%" height="220" style="border:0;border-radius:14px;margin-top:1rem"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=34+Acorn+St,+Lynn,+MA+01902&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><a href="#nosotros">Nosotros</a> | <a href="#menu">Menú</a> | <a href="#contacto">Contacto</a></p>
+  <p style="margin-top:.6rem">© 2026 Cafe Colombia. Todos los derechos reservados. · 34 Acorn St, Lynn, MA 01902 · (781) 593-2444</p>
+</footer>
+
+<script>
+function mostrar(id, boton){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('activa'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('activa'));
+  document.getElementById(id).classList.add('activa');
+  boton.classList.add('activa');
+}
+</script>
+</body>
+</html>
