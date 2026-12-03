@@ -1,9 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://prelodiv.github.io/cafe-colombia/</loc>
-    <lastmod>2026-06-14</lastmod>
+    <loc>https://cafecolombialynn.net/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/alitas.jpg</image:loc><image:title>Alitas de Pollo con Papitas – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/arepa-quesito.jpg</image:loc><image:title>Arepa con Quesito – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/arepa-queso.jpg</image:loc><image:title>Arepa de Queso – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/arroz-con-pollo.jpg</image:loc><image:title>Arroz con Pollo – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/arroz-paisa.jpg</image:loc><image:title>Arroz Paisa – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/bbq-wings.jpg</image:loc><image:title>BBQ Wings – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/buffalo-wings.jpg</image:loc><image:title>Buffalo Wings con Papas – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/bunuelos.jpg</image:loc><image:title>Buñuelo – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/caesar.jpg</image:loc><image:title>Caesar Salad – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/caesar-pollo.jpg</image:loc><image:title>Caesar Salad con Pollo – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/calamari.jpg</image:loc><image:title>Calamari Frito – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/calentado-paisa.jpg</image:loc><image:title>Calentado Paisa – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/camarones-plancha.jpg</image:loc><image:title>Camarones a la Plancha – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/carne-asada.jpg</image:loc><image:title>Carne Asada – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/carne-asada-arepa.jpg</image:loc><image:title>Carne Asada con Arepa y Quesito – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/carne-encebollada.jpg</image:loc><image:title>Carne Encebollada – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/ceviche-camarones.jpg</image:loc><image:title>Ceviche de Camarones con Tostones – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/ceviche-mixto.jpg</image:loc><image:title>Ceviche Mixto con Tostones – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/chicharron.jpg</image:loc><image:title>Chicharrón con Acompañante – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/chicken-fingers.jpg</image:loc><image:title>Chicken Fingers con Papas – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/chorizo-arepa.jpg</image:loc><image:title>Chorizo con Arepa – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/churrasco-argentino.jpg</image:loc><image:title>Churrasco Argentino – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/churros.jpg</image:loc><image:title>Churros – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/croissant.jpg</image:loc><image:title>Bacon, Egg &amp; Cheese Croissant – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/desayuno-americano.jpg</image:loc><image:title>Desayuno Americano – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/desayuno-con-maduro.jpg</image:loc><image:title>Desayuno con Maduro – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/desayuno-de-la-casa.jpg</image:loc><image:title>Desayuno de la Casa – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/desayuno-montanero.jpg</image:loc><image:title>Desayuno Montañero – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/empanadas.jpg</image:loc><image:title>Empanadas de Pollo o Carne – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/ensalada-aguacate.jpg</image:loc><image:title>Ensalada de Aguacate – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/fajita.jpg</image:loc><image:title>Fajita de Res o Pollo – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/fettuccini.jpg</image:loc><image:title>Fettuccini en Salsa Blanca – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/filete-apanado.jpg</image:loc><image:title>Filete Apanado o a la Plancha – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/hamburguesa.jpg</image:loc><image:title>Hamburguesa con Papas – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/hamburguesa-paisa.jpg</image:loc><image:title>Hamburguesa Paisa con Papas – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/huevo-salchicha.jpg</image:loc><image:title>Huevo con Salchicha – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/mar-y-tierra.jpg</image:loc><image:title>Mar y Tierra – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/mini-bandeja.jpg</image:loc><image:title>Mini Bandeja – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/montanero-de-la-casa.jpg</image:loc><image:title>Montañero de la Casa – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/pasta-alfredo.jpg</image:loc><image:title>Pasta Alfredo con Pollo y Brócoli – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/pasta-salsa-rosada.jpg</image:loc><image:title>Pasta con Pollo Desmechado – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/pollo-agridulce.jpg</image:loc><image:title>Pollo de la Casa en Salsa Agridulce – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/pollo-champinones.jpg</image:loc><image:title>Pollo en Salsa de Champiñones – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/pollo-marinero.jpg</image:loc><image:title>Pollo Marinero – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/pupusas.jpg</image:loc><image:title>Pupusas – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/salmon.jpg</image:loc><image:title>Salmón – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/sopa-del-dia.jpg</image:loc><image:title>Sopa del Día – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/tacos.jpg</image:loc><image:title>Combo de 3 Tacos – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/tacos-camarones.jpg</image:loc><image:title>Tacos de Camarones – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/tacos-pescado.jpg</image:loc><image:title>Tacos de Pescado – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/trucha.jpg</image:loc><image:title>Trucha Apanada – Cafe Colombia, Lynn MA</image:title></image:image>
+    <image:image><image:loc>https://cafecolombialynn.net/imagenes/menu/trucha-marinera.jpg</image:loc><image:title>Trucha Marinera – Cafe Colombia, Lynn MA</image:title></image:image>
   </url>
 </urlset>
